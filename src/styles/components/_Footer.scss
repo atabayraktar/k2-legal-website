@@ -142,14 +142,9 @@
     align-items: center;
     color: var(--ash);
     width: 88%;
-    margin: var(--sp-64) auto 0;
+    margin: var(--sp-16) auto 0;
     padding-top: var(--sp-12);
     border-top: 1px solid var(--line-dk);
-    text-align: center;
-
-    @include up(tab-max) {
-      margin-top: var(--sp-96);
-    }
 
     &::before,
     &::after {
@@ -181,11 +176,18 @@
   }
 
   &__rights {
-    margin: 0;
+    margin: var(--sp-64) 0 0;
+    padding-inline: var(--sp-48); // keeps the line clear of the fixed corner buttons on phones
+    text-align: center;
+    text-wrap: balance;
     font-family: var(--font-mono);
     font-weight: 400;
     font-size: 13px;
     line-height: 1.65;
     color: var(--ash);
+
+    @include up(tab-max) {
+      margin-top: var(--sp-96);
+    }
   }
 }

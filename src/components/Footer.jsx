@@ -84,9 +84,9 @@ export default function Footer() {
           </div>
         </div>
 
+        <p className="footer__rights">{fmt(f.rights, { year, legalName: site.legalName })}</p>
         <div className="footer__bottom">
           <MadeByAta />
-          <p className="footer__rights">{fmt(f.rights, { year, legalName: site.legalName })}</p>
         </div>
       </div>
     </footer>
