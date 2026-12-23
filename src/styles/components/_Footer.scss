@@ -137,6 +137,10 @@
   // typewritten note under one hairline, with registration crosses at both ends
   &__bottom {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--ash);
     width: 88%;
     margin: var(--sp-64) auto 0;
     padding-top: var(--sp-12);

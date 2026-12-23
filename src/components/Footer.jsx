@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Docket from './Docket';
 import Logo from './Logo';
+import MadeByAta from './MadeByAta';
 import { useSectionNav } from '../hooks/useSectionNav';
 import { useLogoHome } from '../hooks/useLogoHome';
 import Ledger from './Ledger';
@@ -84,6 +85,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
+          <MadeByAta />
           <p className="footer__rights">{fmt(f.rights, { year, legalName: site.legalName })}</p>
         </div>
       </div>
